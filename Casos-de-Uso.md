@@ -3,6 +3,9 @@
 
 ***
 
+### Requisitos Funcionais e Não Funcionais
+[lista]
+
 ### Tabela de Rastreabilidade
 [tabela]
 
