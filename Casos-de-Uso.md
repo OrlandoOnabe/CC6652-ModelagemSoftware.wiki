@@ -1,5 +1,5 @@
 ### Diagrama
-[foto diagrama]
+<img width="632" height="1682" alt="Diagrama Casos de Uso drawio" src="https://github.com/user-attachments/assets/d55765f1-d1c0-40b0-83fb-096b5ffa2656" />
 
 ***
 
