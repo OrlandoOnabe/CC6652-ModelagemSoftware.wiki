@@ -1,2 +1,3 @@
 ### Diagrama
-![DiagramaSequencia2](https://github.com/user-attachments/assets/9ff7e0e5-e078-4ab0-9616-a4cb5d024d0d)
+![DiagramaSequencia2](https://github.com/user-attachments/assets/6a4ec299-f40b-4c1e-92af-d5fd9f271ce7)
+
