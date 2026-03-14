@@ -35,11 +35,6 @@
 * **RNF12:** O sistema deve registrar, para cada sessão, a quantidade de ingressos vendidos e a renda obtida.
 ***
 
-### Tabela de Rastreabilidade
-[tabela]
-
-***
-
 ### Descrição dos Casos de Uso
 
 ***
