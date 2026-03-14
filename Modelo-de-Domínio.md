@@ -1,2 +1,2 @@
 ### Diagrama
-![DiagramaDominio](https://github.com/user-attachments/assets/d35fb3e8-571b-478d-9ae2-05e28f1b7e56)
+<img width="1150" height="1318" alt="Software drawio(1)" src="https://github.com/user-attachments/assets/7ba4c522-351c-4b7c-b8e8-d582cfed83c0" />
