@@ -23,3 +23,5 @@
 *  Orlando Nagrockis Bertholdo RA: 24.223.003-5
 
 *  Paulo Gabriel Gonçalves Leme RA: 24.123.075-4
+
+*  Luís Miguel de Almeida Guertas RA: 24.123.040-8
