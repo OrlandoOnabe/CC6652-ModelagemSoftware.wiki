@@ -38,11 +38,36 @@
 
 ### Descrição dos Casos de Uso
 
-[Análise de Modelagem de Software UML(1).xlsx](https://github.com/user-attachments/files/25989076/Analise.de.Modelagem.de.Software.UML.1.xlsx)
+#### Casos de Uso do Cliente
 
-[Análise de Modelagem de Software UML.xlsx](https://github.com/user-attachments/files/25989077/Analise.de.Modelagem.de.Software.UML.xlsx)
+| Caso de Uso | Descrição | Requisitos Relacionados |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| UC-01: Cadastrar usuário                   | O prospecto fornece dados pessoais (nome, e-mail, senha, data de nascimento) para criar um perfil. No diagrama de classes, isso alimenta a classe Usuario e define se o cliente pertence ao programa de fidelidade. | RF5, RF11               |
+| UC-02: Verificar catálogo                  | O cliente consulta a lista de filmes disponíveis. O sistema acessa a classe Catalogo, que lista objetos da classse Filme.                                                                                           | RF1                     |
+| UC-03: Escolher sessÃ£o                     | Após escolher o filme, o cliente filtra as sessões disponáveis. O diagrama de classes mostra que a Sessao exibe um Filme em uma Sala específica.                                                                | RF2                     |
+| UC-04: Reservar assento                     | O cliente seleciona um lugar no mapa da sala. Ponto Crítico: Este UC deve validar em tempo real se o assento está livre para evitar duplicidade.                                                                  | RF3, RNF1, RNF2, RNF3   |
+| UC-05: Comprar ingresso                     | Fluxo principal que consolida a reserva. Inclui o pagamento e a geração do objeto Ingresso. Depende da autenticação (UC-09).                                                                                    | RF3                     |
+| UC-06: Receber ingresso grátis             | Extensão do UC-05. Se a data atual for o mês de aniversário do cliente e fidelidade == true, o valor do ingresso é zerado.                                                                                      | RF5, RNF8               |
+| UC-07: Comprar meia-entrada                 | Extensão do UC-05. Aplica 50% de desconto. O sistema deve registrar a categoria (estudante, idoso, professor) para auditoria.                                                                                      | RF4, RNF4, RNF11        |
+| UC-08: Reservar com 2 dias de antecedência | Extensão do UC-04. Exclusivo para membros fidelidade, permitindo acesso prioritário ao mapa de assentos.                                                                                                          | RF11, RF12              |
+| UC-09: Autenticar usuário                  | Verificação de credenciais (e-mail/senha) necessÃ¡ria para finalizar compras ou acessar benefícios de fideliddade.                                                                                                | Geral                   |
 
-[Análise de Diagramas e Requisitos UML.xlsx](https://github.com/user-attachments/files/25989078/Analise.de.Diagramas.e.Requisitos.UML.xlsx)
+#### Casos de Uso do Administrador
+
+| Caso de Uso | Descrição | Requisitos Relacionados |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| UC-10: Selecionar Filmes da ANCINE    | O administrador acessa a lista oficial via SistemaANCINE (conforme diagrama de classes) para escolher quais títulos ppodem ser exibidos. | RF6, RNF7, RNF9         |
+| UC-11/14: Cadastrar/Gerenciar Filmes  | InclusÃ£o de metadados do filme (sinopse, duração, gênero) no banco de dados local após a seleção oficial.                         | RF7, RF8 |
+| UC-12/16: Cadastrar/Gerenciar Sala    | Configuração das salas físicas, definindo tipo (3D, IMAX) e a quantidade/disposição de objetos Assento. | RF9 (implícito) |
+| UC-13/15: Cadastrar/Gerenciar Sessão | Criação do vínculo entre Filme, Sala e Horário. É aqui que a disponibilidade é aberta para o cliente. | RF9, RF10               |
+
+
+#### Casos de Uso do Sistema Ancine
+
+| Caso de Uso                          | Descrição | Requisitos Relacionados |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------- | ----------------------- |
+| UC-17: Enviar relatório para ANCINE | O SistemaRelatorio consolida os dados de Ingresso e Renda de cada Sessão e envia para o SistemaANCINE.    | RNF5, RNF6, RNF9, RNF12 |
+| Auditoria Interna (Automático)      | O sistema deve manter o histórico de todas as transações da classe Ingresso para fins de conferência. | RNF10                   |
 
 
 ***
