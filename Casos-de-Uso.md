@@ -1,5 +1,6 @@
 ### Diagrama
-![DiagramaUC](https://github.com/user-attachments/assets/edadbe38-d5c5-44a8-b301-4f5b0200c935)
+<img width="644" height="1601" alt="Diagrama Casos de Uso drawio(1)" src="https://github.com/user-attachments/assets/d33e4f0c-3099-4e3e-877f-7b5527f50380" />
+
 
 ***
 
