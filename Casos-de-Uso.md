@@ -38,4 +38,11 @@
 
 ### Descrição dos Casos de Uso
 
+[Análise de Modelagem de Software UML(1).xlsx](https://github.com/user-attachments/files/25989076/Analise.de.Modelagem.de.Software.UML.1.xlsx)
+
+[Análise de Modelagem de Software UML.xlsx](https://github.com/user-attachments/files/25989077/Analise.de.Modelagem.de.Software.UML.xlsx)
+
+[Análise de Diagramas e Requisitos UML.xlsx](https://github.com/user-attachments/files/25989078/Analise.de.Diagramas.e.Requisitos.UML.xlsx)
+
+
 ***
