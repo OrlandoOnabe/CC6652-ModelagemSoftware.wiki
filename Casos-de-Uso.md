@@ -68,6 +68,3 @@
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------- | ----------------------- |
 | UC-17: Enviar relatório para ANCINE | O SistemaRelatorio consolida os dados de Ingresso e Renda de cada Sessão e envia para o SistemaANCINE.    | RNF5, RNF6, RNF9, RNF12 |
 | Auditoria Interna (Automático)      | O sistema deve manter o histórico de todas as transações da classe Ingresso para fins de conferência. | RNF10                   |
-
-
-***
